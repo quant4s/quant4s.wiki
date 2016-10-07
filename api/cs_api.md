@@ -7,5 +7,12 @@
 支持的技术指标有DEMA、EMA、LWMA、SMA、T3MA、TMA、TEMA、AROON震荡指标、ADI、ADMIR、ATR、Bolling、Kaufman自适应、MACD、SAR、RSI、SD、随机指标（更多的等待）。
 
 ## 股票交易
+* 买入股票
+
+```
+Buy("000001.XSHE", 100, 10); // 默认使用编号为1的交易接口 
+
+```
+* 卖出股票
 
 ## 选股
