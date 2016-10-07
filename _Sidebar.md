@@ -8,6 +8,6 @@
 
 API文档
 * rest
-* [C#](api/cs_api)
-* [PYTHON](api/py_api)
+* [C#](cs_api)
+* [PYTHON](py_api)
 
