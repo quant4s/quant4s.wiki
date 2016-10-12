@@ -16,9 +16,12 @@
 
 4. 安装、运行quant4s 服务器端
 
-    # 下载源代码
+     下载源代码
 
     从http://github.com/quant4s/quant4s 下载源代码。
-    # 进入到源代码目录
-    # 用maven 编译、打包
+
+     进入到源代码目录
+
+     用maven 编译、打包
+
     `mvn package`
