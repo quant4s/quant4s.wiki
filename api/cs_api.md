@@ -1,8 +1,16 @@
 # CS API
 ## 订阅数据
 * 订阅Bar数据
+
+    `Subscribe("601000.XSHG", TimeSpan.FromMinutes(5), OnData_000001); // 订阅5分Bar`
+
 * 订阅Tick数据
+
+    `Subscribe("000002.XSHE", OnData_000002_TICK); // 订阅Tick`
+
 * 订阅技术指标数据
+
+    `MACD("000001.XSHE",9,9,21, TimeSpan.FromMinutes(5), this.onMacd); //订阅MACD 5分的指标`
 
 支持的技术指标有DEMA、EMA、LWMA、SMA、T3MA、TMA、TEMA、AROON震荡指标、ADI、ADMIR、ATR、Bolling、Kaufman自适应、MACD、SAR、RSI、SD、随机指标（更多的等待）。
 
